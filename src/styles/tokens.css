@@ -1,0 +1,101 @@
+/* ============================================================
+   People Architecture Academy — Design Tokens
+   Premium modern SaaS + consulting knowledge platform
+   ============================================================ */
+
+:root {
+  /* ---- Color: brand ---- */
+  --color-primary: #2f4bc0;
+  --color-primary-strong: #23399a;
+  --color-primary-deep: #1a2c78;
+  --color-primary-soft: #eceffb;
+  --color-primary-faint: #f5f7fd;
+
+  /* ---- Color: accent (gold, used sparingly) ---- */
+  --color-accent: #a87b1f;
+  --color-accent-soft: #f6ecd8;
+
+  /* ---- Color: neutrals ---- */
+  --color-bg: #f6f5f1;
+  --color-surface: #ffffff;
+  --color-surface-2: #fbfaf7;
+  --color-ink: #15181f;
+  --color-ink-soft: #3c4454;
+  --color-muted: #5d6675;
+  --color-faint: #8a93a3;
+  --color-border: #e6e4dd;
+  --color-border-strong: #d2cfc5;
+
+  /* ---- Color: semantic ---- */
+  --color-success: #157a46;
+  --color-success-soft: #e6f4ec;
+  --color-warning: #96650f;
+  --color-warning-soft: #f9f0dc;
+  --color-danger: #b23a3a;
+  --color-danger-soft: #fbeaea;
+  --color-info: #1f5f8a;
+  --color-info-soft: #e7f0f7;
+
+  /* ---- Typography ---- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.8125rem;  /* 13px */
+  --text-base: 0.9375rem;/* 15px */
+  --text-md: 1rem;       /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.5rem;    /* 40px */
+  --text-5xl: 3.25rem;   /* 52px */
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.06em;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ---- Radius ---- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* ---- Elevation ---- */
+  --shadow-xs: 0 1px 2px rgba(21, 24, 31, 0.05);
+  --shadow-sm: 0 1px 3px rgba(21, 24, 31, 0.08), 0 1px 2px rgba(21, 24, 31, 0.04);
+  --shadow-md: 0 4px 12px rgba(21, 24, 31, 0.08), 0 2px 4px rgba(21, 24, 31, 0.04);
+  --shadow-lg: 0 12px 32px rgba(21, 24, 31, 0.12), 0 4px 8px rgba(21, 24, 31, 0.05);
+  --shadow-xl: 0 24px 56px rgba(21, 24, 31, 0.16), 0 8px 16px rgba(21, 24, 31, 0.06);
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.15, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+
+  /* ---- Layout ---- */
+  --max-width: 1200px;
+  --header-height: 64px;
+  --focus-ring: 0 0 0 3px rgba(47, 75, 192, 0.28);
+}
